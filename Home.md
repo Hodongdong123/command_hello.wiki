@@ -16,3 +16,5 @@ Welcome to the command_hello wiki!
     * 용어2-1
 # 문서링크
 [Test](https://github.com/Hodongdong123/command_hello/wiki/_new)
+[미생성 문서1] (https://github.com/Hodongdong123/command_hello/wiki/_new/qweqweqwewqeasdasdasdasd)
+[[미생성 문서2]](https://github.com/Hodongdong123/command_hello/wiki/_new/asdasdascvvsdcasaddsa)
